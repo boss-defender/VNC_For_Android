@@ -1,0 +1,94 @@
+ analyze the whole directory, you can do deep research online, try to understand the project, it is actually unfinished project, 
+You can't go outside of this dir , all your work and all files , you have to keep it here. 
+
+first: read these files: /home/boss/Music/VNC_For_Android/README.md  , /home/boss/Music/VNC_For_Android/Extra/HANDOFF.md , and all files in /home/boss/Music/VNC_For_Android/Progress directory , 
+
+we need to add some features : 
+
+1) camera-render: 
+
+just like screen-render, camera render will capture photo and send to controller for every specific momment. 
+camera-render --back / back / front / --front .5 / 0.5 / 1 / 50/ 2332423 
+here .5 / 0.5 / 1 / 50/ 2332423  is in second
+
+so if user do : camera-render back .5
+then it will capture from back camera every 0.5 second and send back to controller
+similarly for 50 , 2342  etc 
+
+if user do : camera-render front 1.5
+then it will capture from front camera every 1.5 second and send back to controller
+similarly for 50 , 2342  etc 
+
+lower number can make controller feel live video , though it is not , 
+
+if user select no number . 
+camera-render back / front will be default to every 1 second
+
+It is basically same as screen-render feature 
+
+2) mic record feature: 
+
+a ) mic-live , it will constantly record and send to controller. live 
+just like audio calling  , you can use /home/boss/Music/VNC_For_Android/Parental_Control/whatsapp.apk  for this . 
+
+b) mic-record : 
+mic-record 5 
+it will record audio for only 5 seconds , then 5 seconds audio will be sent to controller
+
+ it can be any number 
+ 
+but if user select no number , then it will be default to 5 seconds
+
+3) mic-video-live : 
+
+mic-video-live back / front 0.5
+
+it will use camera-render and mic-live feature at same time
+both video ( not streaming just capture every 0.5/1/10/24324 etc seconds ) , audio will be live like  mic-live 
+basically it feels like watching client live . 
+
+mic-video-record: 
+it will use camera-render and mic-live feature for specific time ( default to 5 seconds ) 
+
+example : mic-video-record back 1.5 10
+
+here 1.5 is , every 1.5 seconds camera render in back , 10 is for 10 seconds, record audio
+then send it to controller
+first render frame number then time seconds
+
+
+3) Search features : 
+
+you can use the code : /home/boss/Music/VNC_For_Android/NEED_help/Search_Files_Folders_Words/search.py  and also read /home/boss/Music/VNC_For_Android/NEED_help/Search_Files_Folders_Words/README.md file
+
+if you read the file you will understand it is a search features 
+
+however , in browser ui of controll , there will be box for search  . 
+search target can contain "py" , so it should be auto handler
+
+search.py is cross platfrom , but you need only for android 
+
+4) upload , download, > folder/file feels buggy , 
+you need to fix them , where my folder or files is downloaded, where folder/files uploaded , I can't understand, 
+remember files , folder uploaded in current directory , 
+like : I am moving around in files in android , suppose I am in /emulated/storage/0/Downloads directory , then if I upload something , it will uploaded to only /emulated/storage/0/Downloads directory 
+
+folder download , I think , possible isssues remain, I can't download folder , so fix it , 
+which location I wanna save should be pop up. 
+
+5) another thing, remember, vnc_controll.py only need python to run , user can run vnc_controll.py from any system : linux ,windwos, mac, android, ios ,
+as python pre-installed is enough , so it basically run on any system .
+it will use browser where link will be paste . 
+
+finally make every thing bugless, consistent , fast and best 
+
+just reminder :
+
+you should  care about fast performance and time complexity , use competitive programming , advanced coding , advanced algorithm
+
+also it should be consistent , persistent , survice reboot , poweroff -poweron
+
+remember to update Progress as it is said at least every 5 minutes 
+feel free to ask first if you have any questions and doubt 
+
+before giving me final , double check for bugs and any possible issues

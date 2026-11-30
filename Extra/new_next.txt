@@ -1,0 +1,47 @@
+ analyze the whole directory, you can do deep research online, try to understand the project, it is actually unfinished project, 
+You can't go outside of this dir , all your work and all files , you have to keep it here. 
+
+first: read these files: /home/boss/Music/VNC_For_Android/README.md  , /home/boss/Music/VNC_For_Android/Extra/HANDOFF.md , and all files in /home/boss/Music/VNC_For_Android/Progress directory , 
+
+we need to fix bugs : 
+1) 
+ well , there is bugs in shell ,
+  like it is working , fine
+  but what if I remotely run a code , like a calculator code just for example
+  in shell I run a calc.py just for example
+  then it will ask first number , 2 number etc
+
+  also if I install python , it will ask for y/n ,
+  also some script running require options to select
+
+  but I see that shell feature is like one command ,
+  , you need to fix this, too
+
+also ctrl + z will terminate the process going on shell, ctrl+b will take it to background 
+
+same as client.py and controller.py 
+
+if you need help:please read:  /home/boss/Music/VNC_For_Android/NEED_help/client.py
+/home/boss/Music/VNC_For_Android/NEED_help/controller.py
+
+they contain shell features . 
+
+also there is an app , termux which I mention earlier 
+
+
+
+fix the all . 
+
+finally make every thing bugless, consistent , fast and best 
+please do online deep research to make them perfect , 
+
+just reminder :
+
+you should  care about fast performance and time complexity , use competitive programming , advanced coding , advanced algorithm
+please do online deep research to make them perfect , 
+also it should be consistent , persistent , survice reboot , poweroff -poweron
+please do online deep research to make them perfect , 
+remember to update Progress as it is said at least every 5 minutes 
+feel free to ask first if you have any questions and doubt 
+
+before giving me final , double check for bugs and any possible issues
