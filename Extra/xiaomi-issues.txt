@@ -1,0 +1,15 @@
+/mnt/shared/All-Projects/Github_Projects/Series-C/VNC_For_Android/
+
+first analyze the whole directory , read all files in all folders
+try to understand the project . specially read carefully all txt , md files 
+everything successfully tested in vivo phone
+we have some issues in xiaomi phone
+even though after giving proper permissions , 
+screen , screen render, camera front , back , uinstall guard , and some other things not working properly, 
+I want you to fix that 
+
+if you read all files in extra , you will see some rules, 
+constant every  5 minutes progress update, , keep all your work only in this dir work , 
+etc , 
+
+follow those rules

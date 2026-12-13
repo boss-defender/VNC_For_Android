@@ -1,0 +1,11 @@
+# Secrets — never commit (signing key, TLS key, auth verifier, captures)
+Our_version/keystore/
+Our_version/vnc_controll_data/
+
+# Local work area (Android SDK, JDK, Zig, decompiled references, probes)
+Work/
+
+# Misc
+__pycache__/
+*.pyc
+.DS_Store

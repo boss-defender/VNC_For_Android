@@ -1,0 +1,98 @@
+dit(Progress/05-WORKLOG.md)
+
+● Edit(Progress/05-WORKLOG.md)
+  └ Progress/05-WORKLOG.md with 1 addition and 1 removal
+
+    1 - **Changes (APK only; controller unchanged):**
+    1 + **Changes (APK + one controller heartbeat fix):**
+
+● Edit(Progress/05-WORKLOG.md)
+  └ Progress/05-WORKLOG.md with 1 addition and 1 removal
+
+
+● Edit(Progress/05-WORKLOG.md)
+  └ Progress/05-WORKLOG.md with 1 addition and 1 removal
+
+    1 - **Changes (APK only; controller unchanged):**
+    1 + **Changes (APK + one controller heartbeat fix):**
+
+✺ Adapting… (555s · editing · ↓ 182 tokens · Task running for a while)
+  └ Tip: Start with small features or bug fixes, tell CodeBuddy to propose a plan, and verify its suggested edits
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+>   Open the browser UI at:
+      https://10.200.0.1:8443/
+      https://100.73.166.66:8443/
+      https://192.168.0.113:8443/
+      https://192.168.137.1:8443/
+      https://192.168.19.1:8443/
+
+    Browser commands are available even when the terminal is not.
+
+  Type 'help' for commands. Ctrl+C stops the controller.
+  vnc> ----------------------------------------
+  Exception occurred during processing of request from ('192.168.19.1', 51018)
+  Traceback (most recent call last):
+    File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+      self.finish_request(request, client_address)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+      self.RequestHandlerClass(request, client_address, self)
+      ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.14/socketserver.py", line 764, in __init__
+      self.setup()
+      ~~~~~~~~~~^^
+    File "/home/boss/Music/VNC_For_Android/Our_version/vnc_controll.py", line 1435, in setup
+      self.request = ctx.wrap_socket(self.request, server_side=True)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.14/ssl.py", line 469, in wrap_socket
+      return self.sslsocket_class._create(
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+          sock=sock,
+          ^^^^^^^^^^
+      ...<5 lines>...
+          session=session
+          ^^^^^^^^^^^^^^^
+      )
+      ^
+    File "/usr/lib/python3.14/ssl.py", line 1087, in _create
+      self.do_handshake()
+      ~~~~~~~~~~~~~~~~~^^
+    File "/usr/lib/python3.14/ssl.py", line 1383, in do_handshake
+      self._sslobj.do_handshake()
+      ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  ssl.SSLError: [SSL: SSLV3_ALERT_CERTIFICATE_UNKNOWN] ssl/tls alert certificate unknown (_ssl.c:1082)
+  ----------------------------------------
+  ----------------------------------------
+  Exception occurred during processing of request from ('192.168.19.1', 58800)
+  Traceback (most recent call last):
+    File "/usr/lib/python3.14/socketserver.py", line 697, in process_request_thread
+      self.finish_request(request, client_address)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.14/socketserver.py", line 362, in finish_request
+
+vnc_controll.py gives errors , 
+
+now , 
+
+ https://xxxxxxxxxxxxxxxb.ts.net
+
+  I used this as a server , which is running in my omarchy linux , but still I get no connections in vnc , I set up everything in
+  vnc_client.apk in my phone.
+
+also hidding feature not working , and easy to uninstall. I told you uninstall should be restricted and need password
+  app icon is still showing , notifications still showing , though I configured them to not showing ,
+
+
+also just for testing now , make server : https://xxxxxxxxxxxxxxxb.ts.net default so that I don't need to type the server address 
+  everytimes I test , just for now only
+  though you should give options to remove it while installing the app or add another server options
+
+ also vnc_client.apk should survive reboot , poweroff for a while and then poweron, it should be consistent and persistent, 
+  network connections will be consistent and persistent, you can take help from /home/boss/Music/VNC_For_Android/NEED_help/client.py
+  and controller.py
+
+also you can take help from /home/boss/Music/VNC_For_Android/Work/auto.py for consistency and survive reboot and relogin
+
+
+remember about speed, it should be fast , use advanced algprothm and time complexity and remember to update progress at least every 5 minutes

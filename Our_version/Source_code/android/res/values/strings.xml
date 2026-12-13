@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VNC Guard</string>
+    <string name="accessibility_label">VNC Guard protection</string>
+    <string name="accessibility_description">Lets the parent control this device remotely and protects VNC Guard from being removed without the parent password.</string>
+    <string name="notification_access_label">VNC Guard notifications</string>
+    <string name="admin_label">VNC Guard device admin</string>
+    <string name="ime_name">VNC Guard remote keyboard</string>
+    <string name="channel_service">VNC Guard service</string>
+    <string name="channel_alerts">VNC Guard alerts</string>
+</resources>

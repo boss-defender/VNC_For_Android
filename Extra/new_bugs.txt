@@ -1,0 +1,24 @@
+keyboard, backspace , enter not working , and thanks that mouse working this time. files can be
+   uploaded and downloaded, but why not folders ?
+  you can take help from /home/boss/Music/VNC_For_Android/NEED_help/File-Share/file-share.py ,
+  here folder share upload , download code is given,
+  don't use its features, but just use its advanced code for fast folder , files download and
+  upload, any size , any type
+
+  vnc> screenshot
+  unknown command; type help
+  vnc>
+
+  you didn't add screenshot,
+  add it ,
+  it will silently take screenshot and send to reciever ,
+
+  also add new feature : screenshot-render
+
+  basically it will take screen shot silently and quitely ,  every .5 second to any second
+  user will decide
+  like minimum .5 maximum 200/300 etc
+  if user select 1 seconds , then it will take screenshot every 1 soconds and send back to
+  controller
+
+  controller will have browser where he can see this like video ,

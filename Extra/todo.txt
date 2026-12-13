@@ -1,0 +1,102 @@
+This is your only directory, only working directory. You cannot go outside of this directory. Even you cannot keep any file outside of this directory. All you have to do, all your work, all your job should be only in this directory. But you can go outside of directory only to read and analyze other files. And also you can do online deep resource about anything for better.
+You are not permitted to edit or modify anything in NEED_help dir , but you are allowed to read everything. this folder might help you. 
+
+/home/boss/Music/VNC_For_Android/Parental_Control
+In this directory you will find four applications for Android. They are valid applications. All we do today is to make our own version of parental control. Only own version of parental control which will be more robust, more simple but more working, less memory consumption, less space consumption, less buggy , more perfect, more fast , more working , simple and just works.
+
+keep all your work in working dir, not outside of this dir , 
+what we are gonna make , we gonna make vnc or parental control app .. for reference , for features, for everything we will use /home/boss/Music/VNC_For_Android/Parental_Control/ 
+you need to unzip or decompile them to read their source code, as our app will be identical . 
+
+you need to keep our version of apps and it's source code in Our_version
+
+
+our version , if user install it , it will ask proper permission from android user , 
+system level admin/root , files, camera , scrween mirroring , remote control , desktop notification , messages read , contacts , find phones/locations. 
+only if user give proper permissions , then it works. 
+it can get system level access or admin access if user allowed it , it get admin level access to everything like files, camera, screen mirror , remote control , notifications, messeages read , contacts , locations , ip address , etc . file upload , download etc , apps install , uninstall , restrict something etc, 
+
+
+So our version will be mostly identical to Parental_Control folder, 
+but here is the catch , 
+network/connection system > all version of , all type of https , http , tcp support , but by default it should be https . 
+network/connections should be advanced and fast , you can take help from /home/boss/Music/VNC_For_Android/NEED_help/ client , controller as they have advanced fast connection system . 
+
+time complexity :  ( for everything ) 
+apps need to fast and efficient.. 
+it need to be super fast for all features they have 
+you should use advanced algorithm , time complexity concepts , competetive programming concepts . 
+you can do online deepresearch for better about these . 
+
+also improve fast connections , reliable connections over any type of network : https, http , tcp ( any version / any type ) 
+improve connections speed , fast , reliable, optimized 
+not only for screen mirror , remote control ,  upload , download , but for everything , all features , command give , recieve output , shell features , and all other features
+
+you can do online deepresearch for better , faster , reliable connections , study and do deepresearch about faster , reliable, connections over any type of network : https, http , tcp ( any version / any type ) and make them better. and Yes https will be first priority but work on all type of connections. improve.
+
+android 7 to 17 or more latest support , 
+
+uninstall difficulty : just like /home/boss/Music/VNC_For_Android/Parental_Control
+it should not be easy to uninstall , may need a password to uninstall , 
+that password may need to be provide while the app is installing 
+like if someone use 123456
+then to uninstall it they have to use same 123456 , otherwise it can't be uninstalled , 
+also to remove one or multiple or all  permission , same password is needed. 
+mainly disallow kids from deleting it . or stop it , 
+
+our version should have hide feature : notification hide, : there will be notification hide permissions while installing the apps . 
+also icon hdie: there will be icon hide permissions while installing , 
+
+
+user can change any permissions later , with same password if match 
+
+double check password
+as it gonna be only way to uninstall , remvoe features , or adding features ,
+that password only parents know . 
+
+server : while installing it , this app will ask for controller server: 
+three options: https / http / tcp 
+if user select tcp 
+then user can add port and ip address . 
+
+if http/ https , then no port needed. only server ip adress and it will be automatic . : you can take help from here : /home/boss/Music/VNC_For_Android/NEED_help/client.py
+about this . 
+
+tailscale , ngrok , pinggy and all other things should be supported as server . 
+
+also another thing , app will allow user to add multiple server, 
+like there will be + button , 
+if plus button click it will ask again three options: https / http / tcp and do the rest to setup 2nd connections. 
+it can be connected to max 5 . 
+when server is connected,  app will knock all the server. 
+
+however, with password or controller can remove or temporary stop one or more connected server. 
+
+It is not some random apps , we gonna upload it in playstore , so properly signing should be neccessary , 
+you can install anything or copy from github or any website for anything to make the applications. 
+
+client apk name : vnc_client.apk
+
+also you need to make controller 
+but controller will not be applications. 
+
+it will be  vnc_controll.py . 
+you can do anything from terminal or browser , just like this: /home/boss/Music/VNC_For_Android/NEED_help/controller.py
+
+for remote controll, screen mirror , it will use default web browser , 
+
+controller can be used from any system : any linux distros , windows, mac , android , ios , 
+you just need to python to be installed. that's it . 
+
+
+
+also You may be disconnected or server error might be happen , or I may need to stop building the progect for a while . 
+so you  need to update all the progress , all technichal details , all failures and successes ,, everything, with also instructions in a way so that If I move this project to another ai model or human, they can easily understand the whole project and start work from where it left off. 
+You should do it at least every 5 minutes, 
+yes at least every 5 minutes , you need to update progess , 
+
+
+I hope you understand , feel free to ask for any questions and doubt. 
+before giving me final , recheck for all bugs and any possible issues, fix them , 
+make everything perfect. 
+both vnc controll , client shoul be fast by time complexity , advanced alogorithm , ( competitive programming ) , advanced network system , advanced modern system . 

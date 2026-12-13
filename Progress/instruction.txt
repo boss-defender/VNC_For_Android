@@ -1,0 +1,32 @@
+VNC Guard — where to begin
+==========================
+
+This folder is the handoff documentation for the VNC_For_Android project.
+
+START HERE, in this order:
+
+  1. Progress/00-START-HERE.md   -> what the project is, current state, quick start
+  2. Progress/06-FUTURE-AGENTS.md -> current position and remaining work
+                                     (P1 / P2), known bugs, Android audit
+                                     checklist, first-30-minute steps
+  3. Progress/02-ARCHITECTURE.md -> module map, threading, design decisions
+  4. Progress/03-PROTOCOL.md     -> the Java <-> Python wire contract
+  5. Progress/04-BUILD.md        -> build / sign / run / test commands
+  6. Progress/05-WORKLOG.md      -> newest-first log of everything done
+  7. Progress/07-SECURITY-PLAYSTORE.md -> security model, Play policy reality
+  8. Progress/08-FEATURE-MATRIX.md     -> feature -> command -> permission/status
+     Progress/01-ANALYSIS.md     -> reference AirDroid APK analysis
+
+Current one-line status:
+  APK built and signed (v1.0.6-test, code 7) and tested over ADB on the
+  vivo V2338A: connects through the Funnel, survives idle/sleep/reboot,
+  blocks the Uninstall action without blocking app info, remembers the
+  working endpoint. Controller deliverable in Our_version/ with a unified
+  auto-detect port. 60 tests pass (Work/tests/run_all.py), including a
+  TLS-terminating proxy. Start at Progress/06-FUTURE-AGENTS.md.
+
+Hard rules:
+  - Work only inside /home/boss/Music/VNC_For_Android.
+  - Never edit NEED_help/ or Parental_Control/ (read-only references).
+  - Keep Progress/ updated as you work.
+  - Keep the app small, fast, dependency-free, and Android 7+ compatible.
